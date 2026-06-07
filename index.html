@@ -1,0 +1,42 @@
+<!doctype html>
+<html class="no-js" lang="ja">
+ <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <title>単身世帯における光熱・水道費の月別消費動向に関する調査</title>
+  <link rel="stylesheet" href="./style.css"/>
+ </head>
+ <body>
+  <main>
+   <h1>単身世帯における光熱・水道費の月別消費動向に関する調査</h1>
+
+   <section>
+    <h2>1. データの概要および可視化</h2>
+    <p>本稿では、総務省統計局「家計調査（単身世帯）」の最新データに基づき、34歳以下の単身世帯における1年間の光熱・水道費（総額）の月別推移を可視化した。季節変動による消費行動の変化を解析する。</p>
+   </section>
+
+   <hr>
+
+   <section>
+    <h2>2. 項目別詳細データの解析</h2>
+    <p>下記のボタンを選択することで、各品目における詳細な月別消費支出額（円）の統計データを切り替えて閲覧することが可能である。</p>
+
+    <div class="controls">
+     <button class="button-item" id="btn-denki">⚡ 電気代データ</button>
+     <button class="button-item" id="btn-gas">🔥 ガス代データ</button>
+     <button class="button-item" id="btn-suido">💧 水道代データ</button>
+    </div>
+
+    <br>
+    
+    <div class="chart-container">
+     <canvas id="chart"></canvas>
+    </div>
+   </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.5.0/chart.umd.min.js" integrity="sha512-Y51n9mtKTVBh3Jbx5pZSJNDDMyY+yGe77DGtBPzRlgsf/YLCh13kSZ3JmfHGzYFCmOndraf0sQgfM654b7dJ3w==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js"></script>
+ </body>
+</html>
